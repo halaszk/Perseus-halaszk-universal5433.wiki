@@ -2,9 +2,9 @@
 
 * [Change-log](https://github.com/halaszk/Perseus-halaszk-universal5433/wiki/Changelog)
 
-### Downloads - Perseus-halaszk-universal5433-V1.0-Public
+### Downloads - Perseus-halaszk-universal5433-V1.0-Stable-Release BOC5 base
 
-.zip for Recovery: [Download](http://198.178.123.198/megosztasok/N910C/Kernel_perseus-halaszk-V0.9F-%5b06-31%5d-%5b16-04%5d-SM-N910C-PWR-CORE.zip)
+.zip for Recovery: [Download](http://198.178.123.199/megosztasok/N910C/Kernel_perseus-halaszk-V1.0-%5b19-13%5d-%5b07-05%5d-SM-N910C-PWR-CORE.zip)
 
 
 ### Issues and solutions:
