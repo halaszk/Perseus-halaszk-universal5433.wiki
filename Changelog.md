@@ -3,13 +3,16 @@ Some functions and code ported from perseus kernels THX AndreiLux for this!
 This kernel is based on N910CXXU1BOB4 and perseus.
 
 **Kernel V0.1-V1.0:**
+* Updated to BOC5 sourcedrop
+* merged mainstream source updates from SM-G920F source (Galaxy S6)
+* Merged GPU DVFS governor driver from SM-G920F
 * exFat working.
 * init.d support
 * Variety of hotfix patches from upstream updated to their final forms.
 * NFS (in-kernel), CIFS, NTFS (as modules) supported.
 * Auto-rooting kernel.
 * Undervolting support. (controlled it from synapse)
-* Overclocking support for CA57 cores up to 2.0GHz
+* Overclocking support for CA57 cores up to 2.1GHz
 * Overclocking support for CA53 cores up to 1.8GHz
 * GPU-MALI: added 800MHz, 733MHz OC freqs 
 * Added GPU Voltage and Clock Control interface
