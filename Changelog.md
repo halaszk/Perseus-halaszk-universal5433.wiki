@@ -3,6 +3,7 @@ Some functions and code ported from perseus kernels THX AndreiLux for this!
 This kernel is based on N910CXXU1BOB4 and perseus.
 
 **Kernel-V1.1:**
+## Kernel:
 * wireless: dhd: Enable standby ARP and multicast packet filters
 * security: SELinux: revert Samsung hard enforcing
 * cpufreq: Remember last policy min/max on cluster restart
@@ -23,6 +24,8 @@ This kernel is based on N910CXXU1BOB4 and perseus.
 * Exynos-Thermal: Smoothen throttling levels
 * CPUFREQ: EGL: increase booting freq to 1.7GHz
 * ARM: enable UNALIGNED_ACCESS
+## Synapse:
+* Added HMP packing mode control for Advanced TAB ( Auto mode will be able to use automatic when you are in POWER_SAVE_MOD in TW ROM, if disabled POWER_SAVE_MOD hmp_little_packing auto disabled so kernel use normal packing (more performance)
 
 **Kernel-V0.1-V1.0:**
 * Updated to BOC5 sourcedrop
