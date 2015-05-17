@@ -27,7 +27,7 @@ This kernel is based on N910CXXU1BOB4 and perseus.
 ##Synapse:##
 * Added HMP packing mode control for Advanced TAB ( Auto mode will be able to use automatic when you are in POWER_SAVE_MOD in TW ROM, if disabled POWER_SAVE_MOD hmp_little_packing auto disabled so kernel use normal packing (more performance)
 
-**Kernel-V0.1-V1.0:**
+##Kernel-V0.1-V1.0:##
 * Updated to BOC5 sourcedrop
 * merged mainstream source updates from SM-G920F source (Galaxy S6)
 * Merged GPU DVFS governor driver from SM-G920F
