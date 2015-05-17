@@ -2,7 +2,29 @@
 Some functions and code ported from perseus kernels THX AndreiLux for this!
 This kernel is based on N910CXXU1BOB4 and perseus.
 
-**Kernel V0.1-V1.0:**
+**Kernel-V1.1:**
+* wireless: dhd: Enable standby ARP and multicast packet filters
+* security: SELinux: revert Samsung hard enforcing
+* cpufreq: Remember last policy min/max on cluster restart
+* HMP: Added HMP_LITTLE_PACKING control from sysfs
+* HMP: sched: Clean up hmp_up_threshold checks
+* HMP: fix out-of-range CPU possible
+* HMP: Do not fork-boost tasks coming from PIDs <= 2
+* HMP: Make idle balance behaviour normal when HMP: HMP_LITTLE_PACKING is disabled
+* ARM: Mali-T760: disabled min/max lock sysfs
+* Various sched/mm/writeback/workqueue fixes
+* gpio: sysfs: fix memory leak in gpiod_export_link
+* gpio: sysfs: fix memory leak in gpiod_sysfs_set_active_low
+* ARM: DMA: ensure that old section mappings are flushed from the TLB
+* cpufreq: interactive: merge interactive governor from new G920F source
+* input_booster: ported from SM-G920F
+* cypress-touchkey: Added input-booster event (from S6)
+* misc: Input booster: Allow configurable levels
+* Exynos-Thermal: Smoothen throttling levels
+* CPUFREQ: EGL: increase booting freq to 1.7GHz
+* ARM: enable UNALIGNED_ACCESS
+
+**Kernel-V0.1-V1.0:**
 * Updated to BOC5 sourcedrop
 * merged mainstream source updates from SM-G920F source (Galaxy S6)
 * Merged GPU DVFS governor driver from SM-G920F
