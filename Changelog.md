@@ -3,7 +3,7 @@ Some functions and code ported from perseus kernels THX AndreiLux for this!
 This kernel is based on N910CXXU1BOB4 and perseus.
 
 **Kernel-V1.1:**
-*## Kernel:
+## Kernel: ##
 * wireless: dhd: Enable standby ARP and multicast packet filters
 * security: SELinux: revert Samsung hard enforcing
 * cpufreq: Remember last policy min/max on cluster restart
