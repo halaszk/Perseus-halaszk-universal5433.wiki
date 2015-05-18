@@ -8,7 +8,7 @@ This kernel is based on N910CXXU1BOB4 and perseus.
 * Optimized Makefile
 
 **Synapse:**
-* Fixed GPU always used lowest freq (266-350MHz), now 3D performance is restored normally (52-55k in Antutu)
+* Fixed GPU always used lowest freq (266-350MHz) at some devices, now 3D performance is restored normally (52-55k in Antutu).
 
 ##Kernel-V1.1:##
 **Kernel:**
