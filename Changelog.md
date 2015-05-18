@@ -2,6 +2,14 @@
 Some functions and code ported from perseus kernels THX AndreiLux for this!
 This kernel is based on N910CXXU1BOB4 and perseus.
 
+##Kernel-V1.2:##
+**Kernel:**
+* Input-touchscreen: Added input-booster event (from S6)
+* Optimized Makefile
+
+**Synapse:**
+* Fixed GPU always used lowest freq (266-350MHz), now 3D performance is restored normally (52-55k in Antutu)
+
 ##Kernel-V1.1:##
 **Kernel:**
 * wireless: dhd: Enable standby ARP and multicast packet filters
