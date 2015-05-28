@@ -5,14 +5,14 @@ This kernel is based on N910CXXU1BOB4 and perseus.
 ##Kernel-V1.3:##
 **Kernel:**
 * Merged N910CXXU1BNL8 sourcecode from OSRC release.
-* Drivers: battery: fully reverted stupid fast_charging driver and make Universal5433 Max77843 charge control (original version thx to Andreilux)
-* Mach-Exynos: added exynos-interface for control min/max online SOC core control
-* Varios fixes for workqueue/procfs/mm/iosched/ext4/sched/irq
-* I think the WIFI touchlag has gone away
+* Drivers: battery: fully reverted stupid fast_charging driver and make Universal5433 Max77843 charge control (original version thx to Andreilux).
+* Mach-Exynos: added exynos-interface for control min/max online SOC core control.
+* Varios fixes for workqueue/procfs/mm/iosched/ext4/sched/irq.
+* I think the WIFI touchlag has gone away.
 * I made Device Tree image file generating script, now we can use a compiled dt.img from our dts source code.
 
 **Synapse:**
-* I added a new TAB to Synapse: HMP: under this TAB we can controlling HMP UP/DOWN migrating thresholds 
+* I added a new TAB to Synapse: HMP: under this TAB we can controlling HMP UP/DOWN migrating thresholds .
 * New charge-control interface under Battery TAB: support and fully controlled the normal and the adaptive-fastcharging, USB, and various MHL charging current.
 
 ##Kernel-V1.2:##
