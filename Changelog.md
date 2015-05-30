@@ -12,6 +12,7 @@ This kernel is based on N910CXXU1BOB4 and perseus.
 
 **Synapse:**
 * Added AC/Main screen off control under Battery TAB.
+
 ##Kernel-V1.3:##
 **Kernel:**
 * Merged N910CXXU1BNL8 sourcecode from OSRC release.
