@@ -2,6 +2,16 @@
 Some functions and code ported from perseus kernels THX AndreiLux for this!
 This kernel is based on N910CXXU1BOB4 and perseus.
 
+##Kernel-V1.3b:##
+**Kernel:**
+* Increasing throttling freq in device tree source
+* Reverted GPU DVFS delay and pm time and GPU "all core on param" to stock value.
+* drivers: battery: Add unstable power detection switch to charger controls.
+* drivers: battery: extern charge_control to SIOP levels control (screen on charge limits).
+* drivers: battery: increase siop limits to higher value, it is fixed the negative Inow value when screen is on and the normal AC charging connected.
+
+**Synapse:**
+* Added AC/Main screen off control under Battery TAB.
 ##Kernel-V1.3:##
 **Kernel:**
 * Merged N910CXXU1BNL8 sourcecode from OSRC release.
