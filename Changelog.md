@@ -2,6 +2,23 @@
 Some functions and code ported from perseus kernels THX AndreiLux for this!
 This kernel is based on N910CXXU1BOB4 and perseus.
 
+##Kernel-V1.4:##
+**Kernel:**
+* Merged N910CXXU1BOE3 Sourcedrop
+* Updated Linux mainstream to 3.10.82
+* Varios fixes for writeback/fs/cpufreq/kernel-scheduler/Wifi-driver/ARM-platforms/mm/kthread_work/smp
+* Drivers: GPU: optimize min/max threshold in dvfs table
+* Exynos5433-common DTS: merge input_booster and IPA config from exynos7420-zero-common
+* Dynamic CPU Hotplug: ported exynos-interface from Universal5410 to control min/max online core control
+* Drivers: sensorhub: reduce wakelock time
+* Drivers: GPU: less dvfs polling time
+* Added fully support for SM-N910U device, now we have a barebone kernel for (C/H/U)
+* Kernel now fully compiled from DTS device tree source
+
+**Synapse:**
+* Added Exynos Core control
+* Various ramfs tweaks
+
 ##Kernel-V1.3b:##
 **Kernel:**
 * Increasing throttling freq in device tree source
