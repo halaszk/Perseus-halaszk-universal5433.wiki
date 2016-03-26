@@ -1,6 +1,12 @@
 # Features / changelist:
 Some functions and code ported from perseus kernels THX AndreiLux for this!
-This kernel is based on N910CXXU1BOB4 and perseus.
+This kernel is based on N910CXXU1COI4 and perseus.
+
+##Kernel-V1.5-V2.1:##
+**Kernel:**
+* Merged N910CXXU1COI4 Sourcedrop
+* Updated Linux mainstream to 3.10.100
+* Varios fixes and performance tweaks for HMP, MM, Kernel_Scheduler etc. (See full changelog on github commits)
 
 ##Kernel-V1.4:##
 **Kernel:**
