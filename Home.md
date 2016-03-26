@@ -2,7 +2,7 @@
 
 * [Change-log](https://github.com/halaszk/Perseus-halaszk-universal5433/wiki/Changelog)
 
-### Downloads - Perseus-halaszk-universal5433-SM-N910C/H-V2.1-Stable-Release COH4 base
+### Downloads - Perseus-halaszk-universal5433-SM-N910C/H-V2.1-Stable-Release COI4 base
 
 .zip for Recovery: [Download](http://198.178.123.199/megosztasok/N910C/Kernel_perseus-halaszk-V2.1-%5b12-51%5d-%5b26-03%5d-SM-N910C-PWR-CORE.zip)
 
