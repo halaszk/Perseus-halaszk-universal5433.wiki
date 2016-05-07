@@ -9,6 +9,7 @@ This kernel is based on N910CXXU2DPCB and perseus.
 * Touchkeys: - added touchkey brightness (regulator voltage) control
              - added Turn display off when 'recent' and 'back' touchkeys are pressed 
 * HMP: do not fork-boost background Android apps
+
 **Synapse:**
 * Added doze control for OS MM
 * Added added touchkey brightness control
