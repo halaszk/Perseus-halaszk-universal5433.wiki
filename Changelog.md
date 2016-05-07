@@ -1,6 +1,18 @@
 # Features / changelist:
 Some functions and code ported from perseus kernels THX AndreiLux for this!
-This kernel is based on N910CXXU1COI4 and perseus.
+This kernel is based on N910CXXU2DPCB and perseus.
+
+##Kernel-V2.2:##
+**Kernel:**
+* Merged N910CXXU2DPCB Sourcedrop for Android 6.0 MM compatibility
+* Updated Linux mainstream to 3.10.101
+* Touchkeys: - added touchkey brightness (regulator voltage) control
+             - added Turn display off when 'recent' and 'back' touchkeys are pressed 
+* HMP: do not fork-boost background Android apps
+**Synapse:**
+* Added doze control for OS MM
+* Added added touchkey brightness control
+* Various Synapse script fixed and merged from SkyHigh kernels
 
 ##Kernel-V1.5-V2.1:##
 **Kernel:**
